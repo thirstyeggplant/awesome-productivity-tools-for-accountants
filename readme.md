@@ -53,6 +53,7 @@ Most accounting software is paid and priced per client or per month. The open-so
 - [Hubdoc](https://www.hubdoc.com) - Fetches bills and statements; included with Xero.
 - [Expensify](https://www.expensify.com) - Employee expenses from photographed receipts.
 - [Adobe Acrobat](https://www.adobe.com/acrobat.html) - Editing, combining and signing PDFs.
+- [Doc Tool Shed Receipt](https://doctoolshed.com/receipt/) - Fill in a receipt template in the browser and export an editable Word file or PDF.
 
 ## Bills, payments and payroll
 
